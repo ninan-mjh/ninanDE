@@ -1,0 +1,46 @@
+# ===== 密钥/凭据（绝对不能上传）=====
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+secrets.*
+*credential*
+*password*
+*_token*
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== 编辑器 =====
+.vscode/
+.idea/
+
+# ===== 日志 =====
+*.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# ===== Node =====
+node_modules/
+
+# ===== ROS =====
+build/
+devel/
+install/
+*.bag
+
+# ===== 编译产物/临时文件 =====
+*.exe
+*.o
+*.obj
+*.tmp
